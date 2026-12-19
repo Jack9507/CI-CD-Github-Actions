@@ -16,6 +16,7 @@ jobs:
     # Job-2
     code:
       runs-on: ubuntu-latest
+      needs: plan
       steps:
         - name: Coding phase
           run: echo "Ask the developer to start coding the software."
@@ -23,6 +24,7 @@ jobs:
     # Job-3
     build:
       runs-on: ubuntu-latest
+      needs: code
       steps:
         - name: Build the code
           run: echo "Build the code using Docker."
@@ -30,6 +32,7 @@ jobs:
     # Job-4
     test:
       runs-on: ubuntu-latest
+      needs: build
       steps:
         - name: Testing phase
           run: echo "Testing team to work on the software build."
@@ -37,6 +40,7 @@ jobs:
     # Job-5
     deploy:
       runs-on: ubuntu-latest
+      needs: test
       steps:
         - name: Deployment phase
           run: echo "Deploy the build to launch your software to entire world."
