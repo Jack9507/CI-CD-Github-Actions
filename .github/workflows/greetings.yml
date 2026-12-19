@@ -1,0 +1,20 @@
+# Workflow -> Jobs -> Steps -> Actions
+name: Greet-Me-Demo
+
+on: workflow_dispatch
+
+jobs:
+  greet-job-1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Morning to Everyone
+        run: echo 'Welcome All, Good Morning'
+  sing-job-2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Old Songs
+        run: echo "Ye pal hume yaad aayege"
+      - name: New Songs
+        run: echo "I am a RockStar"
+
+
