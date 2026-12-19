@@ -40,7 +40,7 @@ jobs:
     # Job-5
     deploy:
       runs-on: ubuntu-latest
-      needs: test
+      needs: [build,test]
       steps:
         - name: Deployment phase
           run: echo "Deploy the build to launch your software to entire world."
