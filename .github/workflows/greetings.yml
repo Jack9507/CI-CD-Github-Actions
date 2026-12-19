@@ -5,7 +5,7 @@ on: workflow_dispatch
 
 jobs:
   greet-job-1:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latest  # Creates Ephermal Ubuntu Container (limited to this step only)
     steps:
       - name: Say Morning to Everyone
         run: echo 'Welcome All, Good Morning'

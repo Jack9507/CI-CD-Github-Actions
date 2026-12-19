@@ -1,0 +1,42 @@
+name: CI-CD-Actions-Demo-1
+
+on:
+  push: 
+    branches: 
+      - main
+
+jobs:
+    # Job-1
+    plan:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Planning phase in DevOps
+          run: echo "Software is in planning phase initially..."
+
+    # Job-2
+    code:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Coding phase
+          run: echo "Ask the developer to start coding the software."
+
+    # Job-3
+    build:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Build the code
+          run: echo "Build the code using Docker."
+
+    # Job-4
+    test:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Testing phase
+          run: echo "Testing team to work on the software build."
+    
+    # Job-5
+    deploy:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Deployment phase
+          run: echo "Deploy the build to launch your software to entire world."
