@@ -1,0 +1,16 @@
+name: PY linter (this is a linter for python files)
+
+on:
+  push:
+    branches: main
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: cloning
+        uses: actions/checkout@v7
+
+      - name: linting
+        uses: super-linter/super-linter@v9.0.0
+      
+        
